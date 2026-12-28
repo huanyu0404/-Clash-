@@ -26,8 +26,7 @@ proxy-groups:
   - name: PROXY
     type: select
     include-all: true
-    proxies:
-      - DIRECT
+
 
 rules:
   - DOMAIN-KEYWORD,stun,PROXY
