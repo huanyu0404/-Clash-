@@ -30,6 +30,9 @@ proxy-groups:
       - DIRECT
 
 rules:
+  - DOMAIN-KEYWORD,stun,PROXY
+  - DST-PORT,3478,PROXY
+  - DST-PORT,5349,PROXY
   - IP-CIDR6,::/0,REJECT,no-resolve
   - GEOSITE,cn,DIRECT
   - GEOIP,CN,DIRECT,no-resolve
